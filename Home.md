@@ -12,6 +12,8 @@ If you would like to help contribute to the pattern please visit the Alpha platf
 
 ***
 
-http://emailtemplates.nhsx.uk
+* [[Creating Emails]]
 
-Design File: https://share.goabstract.com/6f27643f-87fa-48d5-a9a5-4a663dc69a3c
+* Live Template Example: http://emailtemplates.nhsx.uk
+
+* Design File: https://share.goabstract.com/6f27643f-87fa-48d5-a9a5-4a663dc69a3c
